@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple HTML AI Chatbot</title>
+  <link rel="stylesheet" href="chatbot.css" />
+</head>
+<body>
+  <!-- AI Assistant button (floating) -->
+  <button id="assistant-btn" aria-label="Open assistant">AI Assistant</button>
+
+  <!-- Chat UI (hidden by default) -->
+   <div id="chat-container" aria-hidden="true">
+    <header class="chat-header">
+      <h3>AI Assistant</h3>
+      <button id="close-btn" aria-label="Close chat">Back</button>
+    </header>
+
+    <main id="messages" class="messages" role="log" aria-live="polite">
+      
+    </main>
+
+     <form id="input-form" class="input-area" autocomplete="off">
+      <input id="input" type="text" placeholder="Type a message..." />
+      <button type="submit">Send</button>
+    </form>
+
+    <footer class="hint">This is a local rule-based demo. No data leaves your computer.</footer>
+  </div>
+
+  <script src="chatbot.js"></script>
+</body>
+</html>
